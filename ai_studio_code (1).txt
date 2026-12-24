@@ -1,0 +1,2 @@
+rootProject.name = "MHDigitalPay"
+include ':app'

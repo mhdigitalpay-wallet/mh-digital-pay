@@ -1,0 +1,29 @@
+android-native/
+├── settings.gradle
+├── build.gradle
+├── gradle.properties
+└── app/
+    ├── build.gradle
+    └── src/
+        └── main/
+            ├── AndroidManifest.xml
+            ├── java/
+            │   └── com/
+            │       └── mhdigitalpay/
+            │       |   └── wallet/
+            │       │       ├── MainActivity.java
+            │       │       ├── RegisterActivity.java
+            │       │       ├── DashboardActivity.java
+            │       │       └── network/
+            │       │           └── ApiClient.java
+            └── res/
+                ├── drawable/
+                │   └── edit_text_bg.xml
+                ├── layout/
+                │   ├── activity_main.xml
+                │   ├── activity_register.xml
+                │   └── activity_dashboard.xml
+                └── values/
+                    ├── themes.xml
+                    ├── strings.xml
+                    └── arrays.xml
